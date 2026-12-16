@@ -16,5 +16,5 @@ export function calculerFrais (montantPanier, express = false) {
 }
 
 export function calculerFraisRetrait () {
-  0
+  return 0
 }
