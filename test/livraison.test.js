@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { calculerFrais } from '../src/livraison.js'
+import { calculerFrais,calculerFraisRetrait } from '../src/livraison.js'
 
 describe('calculerFrais', () => {
   it('facture 4,90 € sous 50 €', () => {
