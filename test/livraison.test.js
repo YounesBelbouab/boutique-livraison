@@ -22,3 +22,9 @@ describe('livraison express', () => {
     expect(calculerFrais(80, true)).toBe(9.9)
   })
 })
+
+describe('calculerFraisRetrait', () => {
+    it('retourne 0 car le retrait est gratuit', () => {
+        expect(calculerFraisRetrait()).toBe(0)
+    })
+})
